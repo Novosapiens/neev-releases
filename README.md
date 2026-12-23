@@ -45,3 +45,16 @@ Check a download against `SHA256SUMS`:
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
 ```
+## NaQalchi Bandar
+
+Each `naqalchi-bandar-v<version>` release holds [NaQalchi Bandar](https://github.com/Novosapiens/naqalchi-bandar) at that version, made by its `build/publish`:
+
+- `naqalchi-bandar.tar.gz`, one folder, `naqalchi-bandar/`: the Woodpecker clone step `bin/naqalchi` and its libraries; it needs bash 4.4 or later, git 2.35 or later and perl;
+- `SHA256SUMS`, its sha256.
+
+A release's files never change once published.
+Check a download against `SHA256SUMS`:
+
+```sh
+sha256sum --check --ignore-missing SHA256SUMS
+```
