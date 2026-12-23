@@ -32,3 +32,16 @@ Check a download against `SHA256SUMS`:
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
 ```
+## SampadaQ
+
+Each `sampadaq-v<version>` release holds [SampadaQ](https://github.com/Novosapiens/sampadaq) at that version, made by its `build/publish`:
+
+- `sampadaq.tar.gz`, one folder, `sampadaq/`: the Claude Code plugin (its two editing hooks), its program `bin/sampadaq` and the test-smell rules; it needs bash 4.4 or later, jq, perl and git, ast-grep for the test-smell hook, and markdownlint-cli2 for the Markdown hook;
+- `SHA256SUMS`, its sha256.
+
+A release's files never change once published.
+Check a download against `SHA256SUMS`:
+
+```sh
+sha256sum --check --ignore-missing SHA256SUMS
+```
