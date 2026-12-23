@@ -17,3 +17,18 @@ Check a download against `SHA256SUMS`:
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
 ```
+## Jatayu
+
+Each `jatayu-v<version>` release holds [Jatayu](https://github.com/Novosapiens/jatayu) at that version, made by its `build/publish`:
+
+- `jatayu`, the program: one Perl file that needs only perl 5 and its core modules;
+- `permissions.json`, its default lists of what an agent may run;
+- `permissions.v1.json`, the JSON Schema of a permissions file;
+- `SHA256SUMS`, each file's sha256.
+
+A release's files never change once published.
+Check a download against `SHA256SUMS`:
+
+```sh
+sha256sum --check --ignore-missing SHA256SUMS
+```
