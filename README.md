@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="96" alt="neev-releases logo"></p>
+
 # neev-releases
 
 This repo holds ready-made programs, so anyone can download them with no GitHub login.
